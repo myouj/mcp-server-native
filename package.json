@@ -1,0 +1,18 @@
+{
+  "name": "mcp-server-native",
+  "version": "1.0.0",
+  "description": "A native Node.js MCP Server implementation from scratch",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "mcp-server-native": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node tests/test.js",
+    "inspect": "npx @modelcontextprotocol/inspector node src/index.js"
+  },
+  "keywords": ["mcp", "model-context-protocol", "ai"],
+  "license": "MIT"
+}
